@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: wanzar-assistant-ws
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: REQUIRE_WSS
+        value: "true"
+      - key: ALLOWED_ORIGINS
+        value: "https://wanzar-assistant-v41.vercel.app"
+      - key: DB_PATH
+        value: "/tmp/wanzar.db"

@@ -1,0 +1,151 @@
+﻿round,category,question,answer,clue1,clue2,clue3,points,note,image,group,status,difficulty,language
+Échauffement,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#1),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,10,Vérifiée,,grp_1,validée,facile,fr
+Trois indices,الجغرافيا,ما هي عاصمة الجزائر؟ (#2),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,30,تم التحقق,,grp_2,validée,moyen,ar
+Défi visuel,Géographie,Quel fleuve est le plus long du monde ? (#3),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,15,Vérifiée,,grp_3,validée,difficile,fr
+Départage,التاريخ,من هو مؤلف كتاب المقدمة؟ (#4),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,25,تم التحقق,,grp_4,validée,facile,ar
+Échauffement,Littérature,Qui a écrit Les Misérables ? (#5),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,10,Vérifiée,,grp_5,validée,moyen,fr
+Trois indices,الجغرافيا,ما هو أطول نهر في العالم؟ (#6),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,30,تم التحقق,,grp_6,validée,difficile,ar
+Défi visuel,Sciences,Quel est le symbole chimique de l’eau ? (#7),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,15,Vérifiée,,grp_7,validée,facile,fr
+Départage,العلوم,كم عدد أيام السنة الكبيسة؟ (#8),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,25,تم التحقق,,grp_8,validée,moyen,ar
+Échauffement,Sciences,Quelle planète est la plus proche du Soleil ? (#9),Mercure,Système solaire,Planète tellurique,La plus petite des 8,10,Vérifiée,,grp_9,validée,difficile,fr
+Trois indices,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#10),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,30,تم التحقق,,grp_10,validée,facile,ar
+Défi visuel,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#11),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,15,À vérifier par le jury avant passage officiel,,grp_11,brouillon,moyen,fr
+Départage,الجغرافيا,ما هي عاصمة الجزائر؟ (#12),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,25,للمراجعة من طرف لجنة التحكيم,,grp_12,brouillon,difficile,ar
+Échauffement,Géographie,Quel fleuve est le plus long du monde ? (#13),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,10,À vérifier par le jury avant passage officiel,,grp_13,brouillon,facile,fr
+Trois indices,التاريخ,من هو مؤلف كتاب المقدمة؟ (#14),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,30,للمراجعة من طرف لجنة التحكيم,,grp_14,brouillon,moyen,ar
+Défi visuel,Littérature,Qui a écrit Les Misérables ? (#15),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,15,À vérifier par le jury avant passage officiel,,grp_15,brouillon,difficile,fr
+Départage,الجغرافيا,ما هو أطول نهر في العالم؟ (#16),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,25,للمراجعة من طرف لجنة التحكيم,,grp_16,brouillon,facile,ar
+Échauffement,Sciences,Quel est le symbole chimique de l’eau ? (#17),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,10,À vérifier par le jury avant passage officiel,,grp_17,brouillon,moyen,fr
+Trois indices,العلوم,كم عدد أيام السنة الكبيسة؟ (#18),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,30,للمراجعة من طرف لجنة التحكيم,,grp_18,brouillon,difficile,ar
+Défi visuel,Sciences,Quelle planète est la plus proche du Soleil ? (#19),Mercure,Système solaire,Planète tellurique,La plus petite des 8,15,À vérifier par le jury avant passage officiel,,grp_19,brouillon,facile,fr
+Départage,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#20),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,25,للمراجعة من طرف لجنة التحكيم,,grp_20,brouillon,moyen,ar
+Échauffement,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#21),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,10,À vérifier par le jury avant passage officiel,,grp_21,brouillon,difficile,fr
+Trois indices,الجغرافيا,ما هي عاصمة الجزائر؟ (#22),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,30,للمراجعة من طرف لجنة التحكيم,,grp_22,brouillon,facile,ar
+Défi visuel,Géographie,Quel fleuve est le plus long du monde ? (#23),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,15,À vérifier par le jury avant passage officiel,,grp_23,brouillon,moyen,fr
+Départage,التاريخ,من هو مؤلف كتاب المقدمة؟ (#24),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,25,للمراجعة من طرف لجنة التحكيم,,grp_24,brouillon,difficile,ar
+Échauffement,Littérature,Qui a écrit Les Misérables ? (#25),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,10,À vérifier par le jury avant passage officiel,,grp_25,brouillon,facile,fr
+Trois indices,الجغرافيا,ما هو أطول نهر في العالم؟ (#26),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,30,للمراجعة من طرف لجنة التحكيم,,grp_26,brouillon,moyen,ar
+Défi visuel,Sciences,Quel est le symbole chimique de l’eau ? (#27),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,15,À vérifier par le jury avant passage officiel,,grp_27,brouillon,difficile,fr
+Départage,العلوم,كم عدد أيام السنة الكبيسة؟ (#28),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,25,للمراجعة من طرف لجنة التحكيم,,grp_28,brouillon,facile,ar
+Échauffement,Sciences,Quelle planète est la plus proche du Soleil ? (#29),Mercure,Système solaire,Planète tellurique,La plus petite des 8,10,À vérifier par le jury avant passage officiel,,grp_29,brouillon,moyen,fr
+Trois indices,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#30),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,30,للمراجعة من طرف لجنة التحكيم,,grp_30,brouillon,difficile,ar
+Défi visuel,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#31),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,15,À vérifier par le jury avant passage officiel,,grp_1,brouillon,facile,fr
+Départage,الجغرافيا,ما هي عاصمة الجزائر؟ (#32),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,25,للمراجعة من طرف لجنة التحكيم,,grp_2,brouillon,moyen,ar
+Échauffement,Géographie,Quel fleuve est le plus long du monde ? (#33),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,10,À vérifier par le jury avant passage officiel,,grp_3,brouillon,difficile,fr
+Trois indices,التاريخ,من هو مؤلف كتاب المقدمة؟ (#34),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,30,للمراجعة من طرف لجنة التحكيم,,grp_4,brouillon,facile,ar
+Défi visuel,Littérature,Qui a écrit Les Misérables ? (#35),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,15,À vérifier par le jury avant passage officiel,,grp_5,brouillon,moyen,fr
+Départage,الجغرافيا,ما هو أطول نهر في العالم؟ (#36),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,25,للمراجعة من طرف لجنة التحكيم,,grp_6,brouillon,difficile,ar
+Échauffement,Sciences,Quel est le symbole chimique de l’eau ? (#37),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,10,À vérifier par le jury avant passage officiel,,grp_7,brouillon,facile,fr
+Trois indices,العلوم,كم عدد أيام السنة الكبيسة؟ (#38),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,30,للمراجعة من طرف لجنة التحكيم,,grp_8,brouillon,moyen,ar
+Défi visuel,Sciences,Quelle planète est la plus proche du Soleil ? (#39),Mercure,Système solaire,Planète tellurique,La plus petite des 8,15,À vérifier par le jury avant passage officiel,,grp_9,brouillon,difficile,fr
+Départage,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#40),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,25,للمراجعة من طرف لجنة التحكيم,,grp_10,brouillon,facile,ar
+Échauffement,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#41),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,10,À vérifier par le jury avant passage officiel,,grp_11,brouillon,moyen,fr
+Trois indices,الجغرافيا,ما هي عاصمة الجزائر؟ (#42),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,30,للمراجعة من طرف لجنة التحكيم,,grp_12,brouillon,difficile,ar
+Défi visuel,Géographie,Quel fleuve est le plus long du monde ? (#43),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,15,À vérifier par le jury avant passage officiel,,grp_13,brouillon,facile,fr
+Départage,التاريخ,من هو مؤلف كتاب المقدمة؟ (#44),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,25,للمراجعة من طرف لجنة التحكيم,,grp_14,brouillon,moyen,ar
+Échauffement,Littérature,Qui a écrit Les Misérables ? (#45),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,10,À vérifier par le jury avant passage officiel,,grp_15,brouillon,difficile,fr
+Trois indices,الجغرافيا,ما هو أطول نهر في العالم؟ (#46),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,30,للمراجعة من طرف لجنة التحكيم,,grp_16,brouillon,facile,ar
+Défi visuel,Sciences,Quel est le symbole chimique de l’eau ? (#47),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,15,À vérifier par le jury avant passage officiel,,grp_17,brouillon,moyen,fr
+Départage,العلوم,كم عدد أيام السنة الكبيسة؟ (#48),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,25,للمراجعة من طرف لجنة التحكيم,,grp_18,brouillon,difficile,ar
+Échauffement,Sciences,Quelle planète est la plus proche du Soleil ? (#49),Mercure,Système solaire,Planète tellurique,La plus petite des 8,10,À vérifier par le jury avant passage officiel,,grp_19,brouillon,facile,fr
+Trois indices,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#50),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,30,للمراجعة من طرف لجنة التحكيم,,grp_20,brouillon,moyen,ar
+Défi visuel,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#51),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,15,À vérifier par le jury avant passage officiel,,grp_21,brouillon,difficile,fr
+Départage,الجغرافيا,ما هي عاصمة الجزائر؟ (#52),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,25,للمراجعة من طرف لجنة التحكيم,,grp_22,brouillon,facile,ar
+Échauffement,Géographie,Quel fleuve est le plus long du monde ? (#53),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,10,À vérifier par le jury avant passage officiel,,grp_23,brouillon,moyen,fr
+Trois indices,التاريخ,من هو مؤلف كتاب المقدمة؟ (#54),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,30,للمراجعة من طرف لجنة التحكيم,,grp_24,brouillon,difficile,ar
+Défi visuel,Littérature,Qui a écrit Les Misérables ? (#55),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,15,À vérifier par le jury avant passage officiel,,grp_25,brouillon,facile,fr
+Départage,الجغرافيا,ما هو أطول نهر في العالم؟ (#56),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,25,للمراجعة من طرف لجنة التحكيم,,grp_26,brouillon,moyen,ar
+Échauffement,Sciences,Quel est le symbole chimique de l’eau ? (#57),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,10,À vérifier par le jury avant passage officiel,,grp_27,brouillon,difficile,fr
+Trois indices,العلوم,كم عدد أيام السنة الكبيسة؟ (#58),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,30,للمراجعة من طرف لجنة التحكيم,,grp_28,brouillon,facile,ar
+Défi visuel,Sciences,Quelle planète est la plus proche du Soleil ? (#59),Mercure,Système solaire,Planète tellurique,La plus petite des 8,15,À vérifier par le jury avant passage officiel,,grp_29,brouillon,moyen,fr
+Départage,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#60),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,25,للمراجعة من طرف لجنة التحكيم,,grp_30,brouillon,difficile,ar
+Échauffement,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#61),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,10,À vérifier par le jury avant passage officiel,,grp_1,brouillon,facile,fr
+Trois indices,الجغرافيا,ما هي عاصمة الجزائر؟ (#62),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,30,للمراجعة من طرف لجنة التحكيم,,grp_2,brouillon,moyen,ar
+Défi visuel,Géographie,Quel fleuve est le plus long du monde ? (#63),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,15,À vérifier par le jury avant passage officiel,,grp_3,brouillon,difficile,fr
+Départage,التاريخ,من هو مؤلف كتاب المقدمة؟ (#64),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,25,للمراجعة من طرف لجنة التحكيم,,grp_4,brouillon,facile,ar
+Échauffement,Littérature,Qui a écrit Les Misérables ? (#65),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,10,À vérifier par le jury avant passage officiel,,grp_5,brouillon,moyen,fr
+Trois indices,الجغرافيا,ما هو أطول نهر في العالم؟ (#66),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,30,للمراجعة من طرف لجنة التحكيم,,grp_6,brouillon,difficile,ar
+Défi visuel,Sciences,Quel est le symbole chimique de l’eau ? (#67),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,15,À vérifier par le jury avant passage officiel,,grp_7,brouillon,facile,fr
+Départage,العلوم,كم عدد أيام السنة الكبيسة؟ (#68),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,25,للمراجعة من طرف لجنة التحكيم,,grp_8,brouillon,moyen,ar
+Échauffement,Sciences,Quelle planète est la plus proche du Soleil ? (#69),Mercure,Système solaire,Planète tellurique,La plus petite des 8,10,À vérifier par le jury avant passage officiel,,grp_9,brouillon,difficile,fr
+Trois indices,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#70),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,30,للمراجعة من طرف لجنة التحكيم,,grp_10,brouillon,facile,ar
+Défi visuel,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#71),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,15,À vérifier par le jury avant passage officiel,,grp_11,brouillon,moyen,fr
+Départage,الجغرافيا,ما هي عاصمة الجزائر؟ (#72),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,25,للمراجعة من طرف لجنة التحكيم,,grp_12,brouillon,difficile,ar
+Échauffement,Géographie,Quel fleuve est le plus long du monde ? (#73),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,10,À vérifier par le jury avant passage officiel,,grp_13,brouillon,facile,fr
+Trois indices,التاريخ,من هو مؤلف كتاب المقدمة؟ (#74),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,30,للمراجعة من طرف لجنة التحكيم,,grp_14,brouillon,moyen,ar
+Défi visuel,Littérature,Qui a écrit Les Misérables ? (#75),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,15,À vérifier par le jury avant passage officiel,,grp_15,brouillon,difficile,fr
+Départage,الجغرافيا,ما هو أطول نهر في العالم؟ (#76),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,25,للمراجعة من طرف لجنة التحكيم,,grp_16,brouillon,facile,ar
+Échauffement,Sciences,Quel est le symbole chimique de l’eau ? (#77),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,10,À vérifier par le jury avant passage officiel,,grp_17,brouillon,moyen,fr
+Trois indices,العلوم,كم عدد أيام السنة الكبيسة؟ (#78),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,30,للمراجعة من طرف لجنة التحكيم,,grp_18,brouillon,difficile,ar
+Défi visuel,Sciences,Quelle planète est la plus proche du Soleil ? (#79),Mercure,Système solaire,Planète tellurique,La plus petite des 8,15,À vérifier par le jury avant passage officiel,,grp_19,brouillon,facile,fr
+Départage,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#80),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,25,للمراجعة من طرف لجنة التحكيم,,grp_20,brouillon,moyen,ar
+Échauffement,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#81),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,10,À vérifier par le jury avant passage officiel,,grp_21,brouillon,difficile,fr
+Trois indices,الجغرافيا,ما هي عاصمة الجزائر؟ (#82),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,30,للمراجعة من طرف لجنة التحكيم,,grp_22,brouillon,facile,ar
+Défi visuel,Géographie,Quel fleuve est le plus long du monde ? (#83),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,15,À vérifier par le jury avant passage officiel,,grp_23,brouillon,moyen,fr
+Départage,التاريخ,من هو مؤلف كتاب المقدمة؟ (#84),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,25,للمراجعة من طرف لجنة التحكيم,,grp_24,brouillon,difficile,ar
+Échauffement,Littérature,Qui a écrit Les Misérables ? (#85),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,10,À vérifier par le jury avant passage officiel,,grp_25,brouillon,facile,fr
+Trois indices,الجغرافيا,ما هو أطول نهر في العالم؟ (#86),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,30,للمراجعة من طرف لجنة التحكيم,,grp_26,brouillon,moyen,ar
+Défi visuel,Sciences,Quel est le symbole chimique de l’eau ? (#87),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,15,À vérifier par le jury avant passage officiel,,grp_27,brouillon,difficile,fr
+Départage,العلوم,كم عدد أيام السنة الكبيسة؟ (#88),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,25,للمراجعة من طرف لجنة التحكيم,,grp_28,brouillon,facile,ar
+Échauffement,Sciences,Quelle planète est la plus proche du Soleil ? (#89),Mercure,Système solaire,Planète tellurique,La plus petite des 8,10,À vérifier par le jury avant passage officiel,,grp_29,brouillon,moyen,fr
+Trois indices,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#90),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,30,للمراجعة من طرف لجنة التحكيم,,grp_30,brouillon,difficile,ar
+Défi visuel,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#91),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,15,À vérifier par le jury avant passage officiel,,grp_1,brouillon,facile,fr
+Départage,الجغرافيا,ما هي عاصمة الجزائر؟ (#92),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,25,للمراجعة من طرف لجنة التحكيم,,grp_2,brouillon,moyen,ar
+Échauffement,Géographie,Quel fleuve est le plus long du monde ? (#93),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,10,À vérifier par le jury avant passage officiel,,grp_3,brouillon,difficile,fr
+Trois indices,التاريخ,من هو مؤلف كتاب المقدمة؟ (#94),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,30,للمراجعة من طرف لجنة التحكيم,,grp_4,brouillon,facile,ar
+Défi visuel,Littérature,Qui a écrit Les Misérables ? (#95),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,15,À vérifier par le jury avant passage officiel,,grp_5,brouillon,moyen,fr
+Départage,الجغرافيا,ما هو أطول نهر في العالم؟ (#96),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,25,للمراجعة من طرف لجنة التحكيم,,grp_6,brouillon,difficile,ar
+Échauffement,Sciences,Quel est le symbole chimique de l’eau ? (#97),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,10,À vérifier par le jury avant passage officiel,,grp_7,brouillon,facile,fr
+Trois indices,العلوم,كم عدد أيام السنة الكبيسة؟ (#98),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,30,للمراجعة من طرف لجنة التحكيم,,grp_8,brouillon,moyen,ar
+Défi visuel,Sciences,Quelle planète est la plus proche du Soleil ? (#99),Mercure,Système solaire,Planète tellurique,La plus petite des 8,15,À vérifier par le jury avant passage officiel,,grp_9,brouillon,difficile,fr
+Départage,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#100),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,25,للمراجعة من طرف لجنة التحكيم,,grp_10,brouillon,facile,ar
+Échauffement,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#101),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,10,À vérifier par le jury avant passage officiel,,grp_11,brouillon,moyen,fr
+Trois indices,الجغرافيا,ما هي عاصمة الجزائر؟ (#102),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,30,للمراجعة من طرف لجنة التحكيم,,grp_12,brouillon,difficile,ar
+Défi visuel,Géographie,Quel fleuve est le plus long du monde ? (#103),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,15,À vérifier par le jury avant passage officiel,,grp_13,brouillon,facile,fr
+Départage,التاريخ,من هو مؤلف كتاب المقدمة؟ (#104),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,25,للمراجعة من طرف لجنة التحكيم,,grp_14,brouillon,moyen,ar
+Échauffement,Littérature,Qui a écrit Les Misérables ? (#105),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,10,À vérifier par le jury avant passage officiel,,grp_15,brouillon,difficile,fr
+Trois indices,الجغرافيا,ما هو أطول نهر في العالم؟ (#106),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,30,للمراجعة من طرف لجنة التحكيم,,grp_16,brouillon,facile,ar
+Défi visuel,Sciences,Quel est le symbole chimique de l’eau ? (#107),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,15,À vérifier par le jury avant passage officiel,,grp_17,brouillon,moyen,fr
+Départage,العلوم,كم عدد أيام السنة الكبيسة؟ (#108),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,25,للمراجعة من طرف لجنة التحكيم,,grp_18,brouillon,difficile,ar
+Échauffement,Sciences,Quelle planète est la plus proche du Soleil ? (#109),Mercure,Système solaire,Planète tellurique,La plus petite des 8,10,À vérifier par le jury avant passage officiel,,grp_19,brouillon,facile,fr
+Trois indices,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#110),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,30,للمراجعة من طرف لجنة التحكيم,,grp_20,brouillon,moyen,ar
+Défi visuel,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#111),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,15,À vérifier par le jury avant passage officiel,,grp_21,brouillon,difficile,fr
+Départage,الجغرافيا,ما هي عاصمة الجزائر؟ (#112),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,25,للمراجعة من طرف لجنة التحكيم,,grp_22,brouillon,facile,ar
+Échauffement,Géographie,Quel fleuve est le plus long du monde ? (#113),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,10,À vérifier par le jury avant passage officiel,,grp_23,brouillon,moyen,fr
+Trois indices,التاريخ,من هو مؤلف كتاب المقدمة؟ (#114),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,30,للمراجعة من طرف لجنة التحكيم,,grp_24,brouillon,difficile,ar
+Défi visuel,Littérature,Qui a écrit Les Misérables ? (#115),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,15,À vérifier par le jury avant passage officiel,,grp_25,brouillon,facile,fr
+Départage,الجغرافيا,ما هو أطول نهر في العالم؟ (#116),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,25,للمراجعة من طرف لجنة التحكيم,,grp_26,brouillon,moyen,ar
+Échauffement,Sciences,Quel est le symbole chimique de l’eau ? (#117),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,10,À vérifier par le jury avant passage officiel,,grp_27,brouillon,difficile,fr
+Trois indices,العلوم,كم عدد أيام السنة الكبيسة؟ (#118),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,30,للمراجعة من طرف لجنة التحكيم,,grp_28,brouillon,facile,ar
+Défi visuel,Sciences,Quelle planète est la plus proche du Soleil ? (#119),Mercure,Système solaire,Planète tellurique,La plus petite des 8,15,À vérifier par le jury avant passage officiel,,grp_29,brouillon,moyen,fr
+Départage,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#120),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,25,للمراجعة من طرف لجنة التحكيم,,grp_30,brouillon,difficile,ar
+Échauffement,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#121),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,10,À vérifier par le jury avant passage officiel,,grp_1,brouillon,facile,fr
+Trois indices,الجغرافيا,ما هي عاصمة الجزائر؟ (#122),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,30,للمراجعة من طرف لجنة التحكيم,,grp_2,brouillon,moyen,ar
+Défi visuel,Géographie,Quel fleuve est le plus long du monde ? (#123),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,15,À vérifier par le jury avant passage officiel,,grp_3,brouillon,difficile,fr
+Départage,التاريخ,من هو مؤلف كتاب المقدمة؟ (#124),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,25,للمراجعة من طرف لجنة التحكيم,,grp_4,brouillon,facile,ar
+Échauffement,Littérature,Qui a écrit Les Misérables ? (#125),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,10,À vérifier par le jury avant passage officiel,,grp_5,brouillon,moyen,fr
+Trois indices,الجغرافيا,ما هو أطول نهر في العالم؟ (#126),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,30,للمراجعة من طرف لجنة التحكيم,,grp_6,brouillon,difficile,ar
+Défi visuel,Sciences,Quel est le symbole chimique de l’eau ? (#127),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,15,À vérifier par le jury avant passage officiel,,grp_7,brouillon,facile,fr
+Départage,العلوم,كم عدد أيام السنة الكبيسة؟ (#128),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,25,للمراجعة من طرف لجنة التحكيم,,grp_8,brouillon,moyen,ar
+Échauffement,Sciences,Quelle planète est la plus proche du Soleil ? (#129),Mercure,Système solaire,Planète tellurique,La plus petite des 8,10,À vérifier par le jury avant passage officiel,,grp_9,brouillon,difficile,fr
+Trois indices,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#130),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,30,للمراجعة من طرف لجنة التحكيم,,grp_10,brouillon,facile,ar
+Défi visuel,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#131),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,15,À vérifier par le jury avant passage officiel,,grp_11,brouillon,moyen,fr
+Départage,الجغرافيا,ما هي عاصمة الجزائر؟ (#132),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,25,للمراجعة من طرف لجنة التحكيم,,grp_12,brouillon,difficile,ar
+Échauffement,Géographie,Quel fleuve est le plus long du monde ? (#133),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,10,À vérifier par le jury avant passage officiel,,grp_13,brouillon,facile,fr
+Trois indices,التاريخ,من هو مؤلف كتاب المقدمة؟ (#134),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,30,للمراجعة من طرف لجنة التحكيم,,grp_14,brouillon,moyen,ar
+Défi visuel,Littérature,Qui a écrit Les Misérables ? (#135),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,15,À vérifier par le jury avant passage officiel,,grp_15,brouillon,difficile,fr
+Départage,الجغرافيا,ما هو أطول نهر في العالم؟ (#136),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,25,للمراجعة من طرف لجنة التحكيم,,grp_16,brouillon,facile,ar
+Échauffement,Sciences,Quel est le symbole chimique de l’eau ? (#137),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,10,À vérifier par le jury avant passage officiel,,grp_17,brouillon,moyen,fr
+Trois indices,العلوم,كم عدد أيام السنة الكبيسة؟ (#138),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,30,للمراجعة من طرف لجنة التحكيم,,grp_18,brouillon,difficile,ar
+Défi visuel,Sciences,Quelle planète est la plus proche du Soleil ? (#139),Mercure,Système solaire,Planète tellurique,La plus petite des 8,15,À vérifier par le jury avant passage officiel,,grp_19,brouillon,facile,fr
+Départage,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#140),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,25,للمراجعة من طرف لجنة التحكيم,,grp_20,brouillon,moyen,ar
+Échauffement,Géographie,Quelle est la capitale de la wilaya de Saïda ? (#141),Saïda,Ouest algérien,Code wilaya 20,Monts de Daïa,10,À vérifier par le jury avant passage officiel,,grp_21,brouillon,difficile,fr
+Trois indices,الجغرافيا,ما هي عاصمة الجزائر؟ (#142),الجزائر العاصمة,تقع شمال البلاد,تطل على البحر الأبيض المتوسط,تلقب بالبهجة,30,للمراجعة من طرف لجنة التحكيم,,grp_22,brouillon,facile,ar
+Défi visuel,Géographie,Quel fleuve est le plus long du monde ? (#143),Le Nil,Afrique,Traverse l’Égypte,Se jette en Méditerranée,15,À vérifier par le jury avant passage officiel,,grp_23,brouillon,moyen,fr
+Départage,التاريخ,من هو مؤلف كتاب المقدمة؟ (#144),ابن خلدون,عالم اجتماع ومؤرخ,ولد في تونس,عاش في القرن الرابع عشر,25,للمراجعة من طرف لجنة التحكيم,,grp_24,brouillon,difficile,ar
+Échauffement,Littérature,Qui a écrit Les Misérables ? (#145),Victor Hugo,Écrivain français,XIXe siècle,Jean Valjean,10,À vérifier par le jury avant passage officiel,,grp_25,brouillon,facile,fr
+Trois indices,الجغرافيا,ما هو أطول نهر في العالم؟ (#146),نهر النيل,يقع في قارة إفريقيا,يمر بمصر والسودان,يصب في البحر المتوسط,30,للمراجعة من طرف لجنة التحكيم,,grp_26,brouillon,moyen,ar
+Défi visuel,Sciences,Quel est le symbole chimique de l’eau ? (#147),H2O,Molécule,Hydrogène et oxygène,Indispensable à la vie,15,À vérifier par le jury avant passage officiel,,grp_27,brouillon,difficile,fr
+Départage,العلوم,كم عدد أيام السنة الكبيسة؟ (#148),366 يوماً,أكثر من السنة العادية بيوم,يضاف يوم لشهر فبراير,تحدث كل 4 سنوات تقريباً,25,للمراجعة من طرف لجنة التحكيم,,grp_28,brouillon,facile,ar
+Échauffement,Sciences,Quelle planète est la plus proche du Soleil ? (#149),Mercure,Système solaire,Planète tellurique,La plus petite des 8,10,À vérifier par le jury avant passage officiel,,grp_29,brouillon,moyen,fr
+Trois indices,العلوم,ما هي وحدة قياس شدة التيار الكهربائي؟ (#150),الأمبير,وحدة فيزيائية,نسبة إلى عالم فرنسي,يرمز لها بـ A,30,للمراجعة من طرف لجنة التحكيم,,grp_30,brouillon,difficile,ar
